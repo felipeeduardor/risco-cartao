@@ -1,0 +1,24 @@
+{
+  "clientes": 29965,
+  "clientes_teste": 5993,
+  "taxa_calote": 0.221,
+  "auc_validacao": 0.779,
+  "auc_teste": 0.794,
+  "faixas": {
+    "Baixo": {
+      "clientes": 0.659,
+      "calote_real": 0.105,
+      "parte_dos_calotes": 0.312
+    },
+    "Médio": {
+      "clientes": 0.224,
+      "calote_real": 0.31,
+      "parte_dos_calotes": 0.314
+    },
+    "Alto": {
+      "clientes": 0.117,
+      "calote_real": 0.708,
+      "parte_dos_calotes": 0.373
+    }
+  }
+}
