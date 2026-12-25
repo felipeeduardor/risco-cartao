@@ -4,7 +4,7 @@ import json
 from sklearn.metrics import roc_auc_score
 from sklearn.model_selection import StratifiedKFold, cross_val_score, train_test_split
 
-from modelo import (
+from risco.modelo import (
     ALVO, METRICAS, RISCO_ALTO, RISCO_MEDIO,
     carregar_dados, criar_modelo, montar_features, treinar,
 )

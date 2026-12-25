@@ -4,9 +4,9 @@ from pathlib import Path
 import pandas as pd
 from sklearn.ensemble import HistGradientBoostingClassifier
 
-PASTA = Path(__file__).resolve().parent
-CSV = PASTA / "clientes_cartao.csv"
-METRICAS = PASTA / "metricas.json"
+PASTA = Path(__file__).resolve().parent.parent
+CSV = PASTA / "dados" / "clientes_cartao.csv"
+METRICAS = PASTA / "resultados" / "metricas.json"
 
 ALVO = "Y"  # 1 = não pagou no mês seguinte
 # Na base, X6..X11 / X12..X17 / X18..X23 vão do mês mais recente ao mais antigo.

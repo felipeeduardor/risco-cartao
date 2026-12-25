@@ -2,7 +2,7 @@ import json
 
 import streamlit as st
 
-from modelo import METRICAS, avaliar_cliente, carregar_dados, treinar
+from risco.modelo import METRICAS, avaliar_cliente, carregar_dados, treinar
 
 st.set_page_config(page_title="Risco de Calote no Cartão")
 

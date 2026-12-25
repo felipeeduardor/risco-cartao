@@ -3,11 +3,11 @@ from pathlib import Path
 
 from streamlit.testing.v1 import AppTest
 
-from modelo import (
+from risco.modelo import (
     ALVO, FEATURES, avaliar_cliente, carregar_dados, classificar, montar_features, treinar,
 )
 
-APP = str(Path(__file__).resolve().parent / "app.py")
+APP = str(Path(__file__).resolve().parent.parent / "app.py")
 BOM = (200000, 20000, 15000, 0, 0, 0)
 RUIM = (20000, 19000, 500, 3, 3, 5)
 

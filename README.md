@@ -10,7 +10,21 @@ streamlit run app.py
 ```
 
 - `python -m unittest`: roda os testes
-- `python avaliar.py`: refaz a avaliação e atualiza `metricas.json`
+- `python -m risco.avaliar`: refaz a avaliação e atualiza `resultados/metricas.json`
+
+## Organização
+
+```
+risco-cartao/
+├── app.py               tela do Streamlit
+├── risco/
+│   ├── modelo.py        dados, treino e faixas de risco
+│   └── avaliar.py       mede a qualidade do modelo
+├── dados/               base de clientes (CSV)
+├── resultados/          métricas mostradas no app
+├── testes/              testes automáticos
+└── requirements.txt     bibliotecas e versões
+```
 
 ## Dados
 
